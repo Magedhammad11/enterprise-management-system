@@ -17,6 +17,11 @@ a multi-service web platform with three sections, a shopping cart and an admin d
 
 PHP 8 · MySQL (PDO, prepared statements) · HTML · CSS · JavaScript
 
+## Mobile app
+
+The same system has a React Native (Expo) app that uses the JSON API in `api/`:
+[erp-mobile-app](https://github.com/Magedhammad11/erp-mobile-app).
+
 ## Run locally
 
 1. Install XAMPP (Apache + MySQL) and copy this folder into `htdocs/`.
